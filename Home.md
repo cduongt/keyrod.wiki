@@ -1,4 +1,4 @@
-# Keyrod usage guide
+# Keyrod step-by-step guide
 ## Site configuration
 ### OpenNebula configuration
 ### Keystorm configuration
