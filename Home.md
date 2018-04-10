@@ -7,7 +7,7 @@ Groups need to be added to OpenNebula configuration, for Sunstone:
 * Click on Add icon, set the name (e.g. fedcloud.egi.eu) and appropriate permissions and create
 ### Keystorm configuration
 More information on Keystorm configuration can be found on [projects GitHub page](https://github.com/the-rocci-project/keystorm)  
-Recommended way to use Keystorm with OpenNebula is using Docker, there is Docker compose prepared for it:
+Recommended way to use Keystorm with OpenNebula is using Docker, there is Docker compose prepared for it (iniate Docker Swarm beforehand):
 ```
 version: '3.3'
 services:
@@ -75,7 +75,7 @@ secrets:
     external: true
 ```
 
-Some environment variables need to be set before launching compose, keep in mind to change localhost to actual site URL and to generate ID at [EGI OIDC devel site](https://aai-dev.egi.eu/oidc/):
+Some environment variables need to be set before launching compose, keep in mind to change localhost to actual site URL and to generate Client ID/secret at [EGI OIDC devel site](https://aai-dev.egi.eu/oidc/) - ID part goes to COMPOSITORY_OIDC_CLIENT_ID and secret needs to be saved as docker secret apache-oidc-client-secret:
 ```
 export APACHE_OIDC_REDIRECT_LOCATION=http://apache/v3/auth/OS-FEDERATION/websso/oidc/redirect
 export COMPOSITORY_KEYSTORM_VERSION=latest
