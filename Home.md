@@ -74,8 +74,15 @@ secrets:
   keystorm-token-iv:
     external: true
 ```
+Secret description:
+* apache-oidc-client-secret: Keystorm client ID, explained in next paragraph
+* apache-oidc-crypto-passphrase: random passphrase
+* keystorm-opennebula-auth: login credentials to OpenNebula in format `oneadmin:password`
+* keystorm-token-cipher: Cipher used, e.g. `AES-128-CBC`
+* keystorm-token-key: random passphrase with length of at least 16 characters
+* keystorm-token-iv: random passphrase with length of at least 16 characters
 
-Some environment variables need to be set before launching compose, keep in mind to change localhost to actual site URL and to generate Client ID/secret at [EGI OIDC devel site](https://aai-dev.egi.eu/oidc/) - ID part goes to COMPOSITORY_OIDC_CLIENT_ID and secret needs to be saved as docker secret apache-oidc-client-secret:
+Some environment variables need to be set before launching compose, keep in mind to change localhost to actual site URL and to generate Client ID/secret at [EGI OIDC devel site](https://aai-dev.egi.eu/oidc/) - ID part goes to `COMPOSITORY_OIDC_CLIENT_ID` and secret needs to be saved as docker secret `apache-oidc-client-secret`:
 ```
 export APACHE_OIDC_REDIRECT_LOCATION=http://apache/v3/auth/OS-FEDERATION/websso/oidc/redirect
 export COMPOSITORY_KEYSTORM_VERSION=latest
