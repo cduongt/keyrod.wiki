@@ -4,7 +4,7 @@
 OpenNebula does not require any special configuration besides Keystorm running as authentication server.  
 Groups need to be added to OpenNebula configuration, for Sunstone:
 * Go to System->Groups
-* Click on Add icon, set the name (e.g. fedcloud.egi.eu) and appropriate permissions and create
+* Click on Add icon, set the name (e.g. fedcloud.egi.eu),add to attributes parameter "KEYSTORM" with value "YES" and create
 ### Keystorm configuration
 More information on Keystorm configuration can be found on [projects GitHub page](https://github.com/the-rocci-project/keystorm)  
 Recommended way to use Keystorm with OpenNebula is using Docker, there is Docker compose prepared for it (iniate Docker Swarm beforehand):
