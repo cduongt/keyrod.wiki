@@ -98,3 +98,8 @@ export COMPOSITORY_VOMS_CONFIGURATION='{"vos":[{"name":"ops","endpoints":[{"name
 * Login at https://aai-dev.egi.eu/fedcloud/ with EGI SSO
 * Copy Client ID, Client Secret and Refresh Token
 ## Using CLI
+Your command should look something like this:  
+```$ keyrod token -p egi.eu -s https://localhost:5000 -r refresh_token -i client_id -t client_secret -o https://aai-dev.egi.eu/oidc/token```  
+If there is any group available for you, you will get list of groups to join:  
+```Choose one of these groups: [fedcloud.egi.eu]```  
+After authentication you should receive your OpenNebula login in format `user@identity_provider:password`
